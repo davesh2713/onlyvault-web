@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OnlyVault — Privacy Policy & Disclaimer</title>
+  <style>
+    :root { color-scheme: dark light; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+      line-height: 1.65;
+      background: #0b1120;
+      color: #e2e8f0;
+    }
+    h1, h2 { color: #f8fafc; }
+    h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #1e293b; padding-bottom: 6px; }
+    .meta { color: #94a3b8; font-size: 0.9rem; margin-bottom: 2rem; }
+    .card {
+      background: #121a2b;
+      border: 1px solid #283652;
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin: 16px 0;
+    }
+    a { color: #818cf8; }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <h1>OnlyVault — Privacy Policy</h1>
+  <div class="meta">Effective Date: December 2026 · Package: <code>com.nivesh.vault</code></div>
+
+  <div class="card">
+    <strong>Local-First Guarantee:</strong> OnlyVault is an on-device personal wealth and life-record vault.
+    We do <strong>not</strong> operate any cloud servers, user accounts, analytics trackers, or ad networks.
+    Your portfolio holdings, transactions, documents, and crypto addresses stay strictly on your Android device
+    inside an AES-256 SQLCipher encrypted database.
+  </div>
+
+  <h2>1. Information We Do Not Collect</h2>
+  <ul>
+    <li>We do not collect, transmit, store, or sell your personal financial data, PAN, folio numbers, bank accounts, insurance policies, documents, or crypto public addresses.</li>
+    <li>We never ask for broker passwords, banking credentials, OTPs, or crypto seed phrases / private keys.</li>
+    <li>We do not use third-party advertising SDKs or behavioral analytics trackers.</li>
+  </ul>
+
+  <h2>2. Local-Only Data Processing</h2>
+  <ul>
+    <li><strong>Encrypted Storage:</strong> All entries are encrypted locally using SQLCipher (AES-256) with keys protected by the Android Hardware Keystore.</li>
+    <li><strong>File Imports (CAS PDF / Broker Stock CSVs):</strong> Files you select via Android's Storage Access Framework are decrypted and parsed entirely on-device. Passwords entered for CAS PDFs are cleared from memory immediately after parsing.</li>
+    <li><strong>Encrypted Backups & PDF Reports:</strong> Backups (<code>.niveshbackup</code>) use passphrase-derived AES-256-GCM encryption and are saved only to locations you explicitly choose.</li>
+  </ul>
+
+  <h2>3. Public Market Data Requests</h2>
+  <p>
+    To display latest Mutual Fund NAVs, public stock quotes, crypto spot prices, and USD/INR exchange rates,
+    OnlyVault makes direct read-only HTTPS requests from your device to public endpoints
+    (such as AMFI India, MFAPI, and Yahoo Finance). These requests contain only public scheme codes or ticker symbols
+    — never your holdings, quantities, or identity.
+  </p>
+
+  <h2>4. In-App Purchases (Google Play Billing)</h2>
+  <p>
+    Optional <strong>OnlyVault Pro</strong> upgrades and voluntary <strong>Tip Jar</strong> contributions are processed
+    entirely by Google Play Billing. OnlyVault does not see or store your credit card, UPI, or payment details.
+  </p>
+
+  <h2>5. Permissions Used</h2>
+  <ul>
+    <li><strong>Internet / Network State:</strong> Used solely for public market price/NAV lookups and Google Play Billing.</li>
+    <li><strong>Biometric / Device Credential:</strong> Used locally to lock and unlock your vault.</li>
+    <li><strong>Notifications (Optional):</strong> Used locally on-device for renewal, SIP, maturity, and document expiry reminders.</li>
+  </ul>
+
+  <h2>6. Non-Advisory Disclaimer</h2>
+  <p>
+    OnlyVault is strictly an informational personal record-keeping and mathematical calculation utility.
+    It is <strong>not</strong> a SEBI-registered investment adviser, broker, tax consultant, or financial institution.
+    Capital gains, XIRR, and calculator outputs are mathematical estimates for personal reference only — please verify
+    tax filings and financial decisions with a qualified Chartered Accountant or registered advisor.
+  </p>
+
+  <h2>7. Data Deletion</h2>
+  <p>
+    Because all data is stored locally on your device, you can delete your portfolio records anytime inside
+    <strong>Settings → Clear All Portfolio Transactions</strong>, or remove all data completely by uninstalling the app.
+  </p>
+
+  <h2>8. Contact</h2>
+  <p>
+    OnlyVault is published by <strong>Techstep Software Solutions</strong>. For privacy or support inquiries, please contact us via the support email listed on the OnlyVault App Store or Google Play Store page.
+  </p>
+  <p style="margin-top: 24px; font-size: 0.9rem; color: #64748b;">
+    © 2026 Techstep Software Solutions. All rights reserved.
+  </p>
+</body>
+</html>
