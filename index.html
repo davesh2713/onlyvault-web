@@ -151,6 +151,29 @@
       background: var(--surface-hover);
       border-color: var(--border-glow);
     }
+    .play-badge-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 0;
+      transition: transform 0.18s ease, filter 0.18s ease;
+    }
+    .play-badge-link:hover {
+      filter: brightness(1.08);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .play-badge-link:hover { transform: translateY(-1px); }
+    }
+    .play-badge-img {
+      height: 64px;
+      width: auto;
+      display: block;
+      margin: -8px -9px;
+    }
+    .play-badge-img--nav {
+      height: 46px;
+      margin: -6px -7px;
+    }
 
     /* Hero */
     .hero {
@@ -568,8 +591,8 @@
         <a href="#pro">Free &amp; Pro</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.nivesh.vault" target="_blank" rel="noopener noreferrer">
-        Get on Google Play
+      <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.nivesh.vault" target="_blank" rel="noopener noreferrer" aria-label="Get OnlyVault on Google Play">
+        <img class="play-badge-img play-badge-img--nav" src="assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" />
       </a>
     </div>
   </header>
@@ -586,11 +609,8 @@
             Import CAMS/KFintech CAS PDFs and broker CSVs completely offline — no cloud servers, no ads, and no bank or broker passwords ever requested.
           </p>
           <div class="cta-row">
-            <a class="btn-primary play-btn" href="https://play.google.com/store/apps/details?id=com.nivesh.vault" target="_blank" rel="noopener noreferrer">
-              <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.334V3.148c0-.525.235-.996.61-1.334zm11.24 11.24l2.742 2.742-11.12 6.322 8.378-9.064zm3.78-2.15l2.337 1.328a1.25 1.25 0 0 1 0 2.174l-2.337 1.328-2.99-2.415 2.99-2.415zM6.472 1.882l11.12 6.322-2.742 2.742-8.378-9.064z"/>
-              </svg>
-              Download on Google Play
+            <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.nivesh.vault" target="_blank" rel="noopener noreferrer" aria-label="Get OnlyVault on Google Play">
+              <img class="play-badge-img" src="assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" />
             </a>
             <a class="btn-secondary" href="#screenshots">See Screenshots</a>
           </div>
@@ -791,11 +811,8 @@
           <p style="margin: 0 auto 24px; max-width: 52ch; color: var(--muted);">
             Install OnlyVault free on Android — no signup, no ads, and ready in 30 seconds.
           </p>
-          <a class="btn-primary play-btn" href="https://play.google.com/store/apps/details?id=com.nivesh.vault" target="_blank" rel="noopener noreferrer">
-            <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M3.61 1.814L13.793 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.334V3.148c0-.525.235-.996.61-1.334zm11.24 11.24l2.742 2.742-11.12 6.322 8.378-9.064zm3.78-2.15l2.337 1.328a1.25 1.25 0 0 1 0 2.174l-2.337 1.328-2.99-2.415 2.99-2.415zM6.472 1.882l11.12 6.322-2.742 2.742-8.378-9.064z"/>
-            </svg>
-            Get OnlyVault on Google Play
+          <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=com.nivesh.vault" target="_blank" rel="noopener noreferrer" aria-label="Get OnlyVault on Google Play">
+            <img class="play-badge-img" src="assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" />
           </a>
         </div>
       </div>
